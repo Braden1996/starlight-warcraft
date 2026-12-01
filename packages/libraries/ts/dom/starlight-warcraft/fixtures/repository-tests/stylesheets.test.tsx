@@ -20,9 +20,9 @@ import {
   Panel,
   Skeleton,
   Spinner,
-} from "./react/index.ts";
+} from "../../src/react/index.ts";
 
-const STYLES = join(dirname(fileURLToPath(import.meta.url)), "styles");
+const STYLES = join(dirname(fileURLToPath(import.meta.url)), "../../src/styles");
 const QUALITIES = ["common", "uncommon", "rare", "epic", "legendary"] as const;
 
 function stylesheet(name: string): string {
