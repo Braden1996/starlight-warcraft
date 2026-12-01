@@ -42,12 +42,12 @@ jobs:
         with:
           node-version: 26.13.1
           package-manager-cache: false
-      - uses: Braden1996/sergeant-releases/actions/setup@v0.18.2
+      - uses: Braden1996/sergeant-releases/actions/setup@v0.18.5
         with:
           seal-sysctl: "true"
       - run: sgt --no-daemon install --frozen
       - id: deployment
-        uses: Braden1996/sergeant-releases/actions/deploy-astro-pages@v0.18.2
+        uses: Braden1996/sergeant-releases/actions/deploy-astro-pages@v0.18.5
         with:
           unit: "@starlight-warcraft/demo"
           deploy: "true"
