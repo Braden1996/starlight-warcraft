@@ -8,4 +8,19 @@
   "cache": {
     "untrackable": "degrade",
   },
+  "tasks": {
+    "repository-tests": {
+      "description": "Verify shipped stylesheet and texture files on the repository.",
+      "check": true,
+      "cache": false,
+      "run": [
+        "node",
+        "scripts/check-repository.effect.mjs",
+        "test",
+        "./packages/libraries/ts/dom/starlight-warcraft/fixtures/repository-tests/stylesheets.test.tsx",
+      ],
+      "inputs": ["scripts/check-repository.effect.mjs"],
+      "tools": ["bun", "node"],
+    },
+  },
 }
