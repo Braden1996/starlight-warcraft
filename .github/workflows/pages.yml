@@ -42,7 +42,7 @@ jobs:
         with:
           node-version: 26.13.1
           package-manager-cache: false
-      - uses: Braden1996/sergeant-releases/actions/setup@v0.21.0
+      - uses: Braden1996/sergeant-releases/actions/setup@v0.21.1
         with:
           seal-sysctl: "true"
       - run: sgt --no-daemon install --frozen
