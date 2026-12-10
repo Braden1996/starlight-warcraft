@@ -34,11 +34,11 @@ jobs:
         with:
           cache: false
           install_args: aqua:rhysd/actionlint aqua:zizmorcore/zizmor aqua:lycheeverse/lychee aqua:gitleaks/gitleaks
-      - uses: Braden1996/sergeant-releases/actions/setup@v0.22.1
+      - uses: Braden1996/sergeant-releases/actions/setup@v0.23.0
         with:
           seal-sysctl: "true"
-      - uses: Braden1996/sergeant-releases/actions/ci@v0.22.1
-      - uses: Braden1996/sergeant-releases/actions/release-npm@v0.22.1
+      - uses: Braden1996/sergeant-releases/actions/ci@v0.23.0
+      - uses: Braden1996/sergeant-releases/actions/release-npm@v0.23.0
         with:
           working-directory: packages/libraries/ts/dom/starlight-warcraft
           changelog: ../../../../../CHANGELOG.md
