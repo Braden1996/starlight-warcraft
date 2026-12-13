@@ -12,7 +12,6 @@
         "@types/node": "catalog:",
         "oxlint": "1.93.0",
         "oxlint-tsgolint": "7.0.2009",
-        "starlight-warcraft": "workspace:*",
       },
     },
     "packages/libraries/ts/dom/starlight-warcraft": {
