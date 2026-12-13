@@ -12,6 +12,7 @@
     "repository-tests": {
       "description": "Verify shipped stylesheet and texture files on the repository.",
       "check": true,
+      "mode": "live",
       "cache": false,
       "run": [
         "node",
