@@ -15,9 +15,6 @@ mise exec -- sgt check
 Run `mise exec -- sgt test` and `mise exec -- sgt build` before opening a pull request. Start the demo with
 `mise exec -- bun --cwd packages/runtimes/demo run dev`.
 
-Until the 0.15.0 release is published, put the local Sergeant release binary on PATH and supply the three npm
-tarballs in `../sergeant/dist/npm/`. Exclude `http:sgt` from mise by setting `MISE_DISABLE_TOOLS=http:sgt`.
-
 ## Style
 
 - **No code comments.** Use descriptive names and small functions instead. If something needs explaining, it needs a
