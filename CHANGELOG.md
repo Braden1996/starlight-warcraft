@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-18
+
+### Changed
+
+- The theme now ships a compiled JavaScript entry point for Node. The package retains its TypeScript types and stylesheet exports.
+
 ## [0.2.0] - 2026-11-16
 
 ### Added
@@ -39,6 +45,7 @@ All notable changes to this project are documented here. The format follows
 - Design tokens: `--wc-gold-*`, `--wc-stone-*`, `--wc-font-display`, `--wc-ring`, `--wc-card-foreground`,
   `--wc-muted-foreground` and `--wc-destructive`.
 
-[Unreleased]: https://github.com/Braden1996/starlight-warcraft/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/Braden1996/starlight-warcraft/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/Braden1996/starlight-warcraft/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/Braden1996/starlight-warcraft/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/Braden1996/starlight-warcraft/releases/tag/v0.1.0

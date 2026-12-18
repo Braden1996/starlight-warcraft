@@ -38,6 +38,17 @@ jobs:
         with:
           seal-sysctl: "true"
       - uses: Braden1996/sergeant-releases/actions/ci@v0.27.1
+      - name: Build the Node entry point for npm
+        working-directory: packages/libraries/ts/dom/starlight-warcraft
+        run: |
+          bun build src/index.ts --target=node --packages=external --outfile=dist/index.js
+          node --input-type=module <<'JS'
+          import { readFileSync, writeFileSync } from "node:fs";
+          const pkg = JSON.parse(readFileSync("package.json", "utf8"));
+          pkg.exports["."] = { types: "./src/index.ts", default: "./dist/index.js" };
+          pkg.files.push("dist/index.js");
+          writeFileSync("package.json", JSON.stringify(pkg, null, 2) + "\n");
+          JS
       - uses: Braden1996/sergeant-releases/actions/release-npm@v0.27.1
         with:
           working-directory: packages/libraries/ts/dom/starlight-warcraft

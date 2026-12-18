@@ -16,7 +16,7 @@
     },
     "packages/libraries/ts/dom/starlight-warcraft": {
       "name": "starlight-warcraft",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "dependencies": {
         "@fontsource/cinzel": "catalog:",
         "@radix-ui/react-slot": "catalog:",
