@@ -34,10 +34,10 @@ jobs:
         with:
           cache: false
           install_args: aqua:rhysd/actionlint aqua:zizmorcore/zizmor aqua:lycheeverse/lychee aqua:gitleaks/gitleaks
-      - uses: Braden1996/sergeant-releases/actions/setup@v0.27.1
+      - uses: Braden1996/sergeant-releases/actions/setup@v0.27.2
         with:
           seal-sysctl: "true"
-      - uses: Braden1996/sergeant-releases/actions/ci@v0.27.1
+      - uses: Braden1996/sergeant-releases/actions/ci@v0.27.2
       - name: Build the Node entry point for npm
         working-directory: packages/libraries/ts/dom/starlight-warcraft
         run: |
@@ -49,7 +49,7 @@ jobs:
           pkg.files.push("dist/index.js");
           writeFileSync("package.json", JSON.stringify(pkg, null, 2) + "\n");
           JS
-      - uses: Braden1996/sergeant-releases/actions/release-npm@v0.27.1
+      - uses: Braden1996/sergeant-releases/actions/release-npm@v0.27.2
         with:
           working-directory: packages/libraries/ts/dom/starlight-warcraft
           changelog: ../../../../../CHANGELOG.md
