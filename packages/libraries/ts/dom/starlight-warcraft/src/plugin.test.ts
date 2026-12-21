@@ -1,36 +1,30 @@
 import { describe, expect, test } from "bun:test";
 
 import { starlightWarcraft } from "./index.ts";
-import { FONT_STYLESHEET, THEME_STYLESHEET, themeStylesheets, withThemeFirst } from "./theme-stylesheets.ts";
+import { withThemeFirst } from "./theme-stylesheets.ts";
 
-describe("themeStylesheets", () => {
+describe("withThemeFirst", () => {
+  const font = "starlight-warcraft/styles/fonts.css";
+  const theme = "starlight-warcraft/styles/starlight.css";
+
   test("loads the self-hosted Cinzel font before the theme by default", () => {
-    expect(themeStylesheets({})).toEqual([FONT_STYLESHEET, THEME_STYLESHEET]);
+    expect(withThemeFirst(undefined, {})).toEqual([font, theme]);
   });
 
   test("leaves the font out when fonts is false", () => {
-    expect(themeStylesheets({ fonts: false })).toEqual([THEME_STYLESHEET]);
-  });
-});
-
-describe("withThemeFirst", () => {
-  test("puts the theme before the site's own stylesheets so the site can override it", () => {
-    expect(withThemeFirst(["./src/styles/site.css"], {})).toEqual([
-      FONT_STYLESHEET,
-      THEME_STYLESHEET,
-      "./src/styles/site.css",
-    ]);
+    expect(withThemeFirst(undefined, { fonts: false })).toEqual([theme]);
   });
 
-  test("works when the site has no custom CSS", () => {
-    expect(withThemeFirst(undefined, { fonts: false })).toEqual([THEME_STYLESHEET]);
+  test("puts site overrides after the theme in their original order", () => {
+    expect(withThemeFirst(["./site.css", "./print.css"], {})).toEqual([font, theme, "./site.css", "./print.css"]);
   });
 
-  test("does not add the theme twice when the site already lists it", () => {
-    expect(withThemeFirst([THEME_STYLESHEET, "./site.css"], { fonts: false })).toEqual([
-      THEME_STYLESHEET,
-      "./site.css",
-    ]);
+  test("moves existing theme styles to the front without duplicating them", () => {
+    expect(withThemeFirst(["./site.css", theme, font, theme], {})).toEqual([font, theme, "./site.css"]);
+  });
+
+  test("preserves an explicitly supplied font when automatic fonts are off", () => {
+    expect(withThemeFirst([font, theme, "./site.css"], { fonts: false })).toEqual([theme, font, "./site.css"]);
   });
 });
 
