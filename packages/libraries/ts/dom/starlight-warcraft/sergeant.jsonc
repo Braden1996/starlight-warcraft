@@ -1,4 +1,9 @@
 {
   "name": "@starlight-warcraft/library",
   "kind": "ts:dom",
+  "check": {
+    "stylesheets": {
+      "run": ["bun", "test", "./fixtures/repository-tests"],
+    },
+  },
 }

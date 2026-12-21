@@ -19,8 +19,8 @@ Run `mise exec -- sgt test` and `mise exec -- sgt build` before opening a pull r
 
 - **No code comments.** Use descriptive names and small functions instead. If something needs explaining, it needs a
   better name or a test.
-- **Colocated tests.** Every `x.tsx` has an `x.test.tsx` beside it. `src/stylesheets.test.tsx` checks that every class
-  a component renders is styled and that every texture exists.
+- **Colocated tests.** Every `x.tsx` has an `x.test.tsx` beside it. The `stylesheets` check in
+  `fixtures/repository-tests/` verifies that every class a component renders is styled and every texture exists.
 - **Strict types.** Sergeant checks TypeScript. Avoid `any`, non-null assertions, and unchecked casts.
 - **Plain CSS.** Components use `wc-*` classes and data attributes, all inside `@layer starlight-warcraft`. Do not add
   Tailwind or a CSS-in-JS dependency: consumers must not need either.
