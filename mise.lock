@@ -25,7 +25,19 @@ checksum_source = "mise-versions"
 url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz"
 url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332058"
 
+[tools."aqua:gitleaks/gitleaks"."platforms.linux-x64-baseline"]
+checksum = "sha256:551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+checksum_source = "mise-versions"
+url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz"
+url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332058"
+
 [tools."aqua:gitleaks/gitleaks"."platforms.linux-x64-musl"]
+checksum = "sha256:551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+checksum_source = "mise-versions"
+url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz"
+url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332058"
+
+[tools."aqua:gitleaks/gitleaks"."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
 checksum_source = "mise-versions"
 url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz"
@@ -43,7 +55,19 @@ checksum_source = "mise-versions"
 url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_darwin_x64.tar.gz"
 url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332053"
 
+[tools."aqua:gitleaks/gitleaks"."platforms.macos-x64-baseline"]
+checksum = "sha256:dfe101a4db2255fc85120ac7f3d25e4342c3c20cf749f2c20a18081af1952709"
+checksum_source = "mise-versions"
+url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_darwin_x64.tar.gz"
+url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378332053"
+
 [tools."aqua:gitleaks/gitleaks"."platforms.windows-x64"]
+checksum = "sha256:d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e"
+checksum_source = "mise-versions"
+url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip"
+url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378333178"
+
+[tools."aqua:gitleaks/gitleaks"."platforms.windows-x64-baseline"]
 checksum = "sha256:d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e"
 checksum_source = "mise-versions"
 url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip"
@@ -72,7 +96,19 @@ checksum_source = "mise-versions"
 url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409959156"
 
+[tools."aqua:lycheeverse/lychee"."platforms.linux-x64-baseline"]
+checksum = "sha256:1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a"
+checksum_source = "mise-versions"
+url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409959156"
+
 [tools."aqua:lycheeverse/lychee"."platforms.linux-x64-musl"]
+checksum = "sha256:73657a111819a30c47c08352896796f23d64e4eb2b3ed39b6d32149241566fc5"
+checksum_source = "mise-versions"
+url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409959271"
+
+[tools."aqua:lycheeverse/lychee"."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:73657a111819a30c47c08352896796f23d64e4eb2b3ed39b6d32149241566fc5"
 checksum_source = "mise-versions"
 url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-musl.tar.gz"
@@ -90,7 +126,19 @@ checksum_source = "mise-versions"
 url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409957687"
 
+[tools."aqua:lycheeverse/lychee"."platforms.macos-x64-baseline"]
+checksum = "sha256:887503a9cff667d322b8d0892b40bf49976eb9507af8483220a3706cdad55978"
+checksum_source = "mise-versions"
+url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409957687"
+
 [tools."aqua:lycheeverse/lychee"."platforms.windows-x64"]
+checksum = "sha256:32975d1493ee1a975d6bb41e4fb56fe419cb442ded628bb772ba2e614acfacad"
+checksum_source = "mise-versions"
+url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/409959491"
+
+[tools."aqua:lycheeverse/lychee"."platforms.windows-x64-baseline"]
 checksum = "sha256:32975d1493ee1a975d6bb41e4fb56fe419cb442ded628bb772ba2e614acfacad"
 checksum_source = "mise-versions"
 url = "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-pc-windows-msvc.zip"
@@ -119,7 +167,19 @@ url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_
 url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924896"
 provenance = "github-attestations"
 
+[tools."aqua:rhysd/actionlint"."platforms.linux-x64-baseline"]
+checksum = "sha256:8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8"
+url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924896"
+provenance = "github-attestations"
+
 [tools."aqua:rhysd/actionlint"."platforms.linux-x64-musl"]
+checksum = "sha256:8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8"
+url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924896"
+provenance = "github-attestations"
+
+[tools."aqua:rhysd/actionlint"."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8"
 url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924896"
@@ -137,7 +197,19 @@ url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_
 url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924880"
 provenance = "github-attestations"
 
+[tools."aqua:rhysd/actionlint"."platforms.macos-x64-baseline"]
+checksum = "sha256:5b44c3bc2255115c9b69e30efc0fecdf498fdb63c5d58e17084fd5f16324c644"
+url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924880"
+provenance = "github-attestations"
+
 [tools."aqua:rhysd/actionlint"."platforms.windows-x64"]
+checksum = "sha256:6e7241b51e6817ea6a047693d8e6fed13b31819c9a0dd6c5a726e1592d22f6e9"
+url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_windows_amd64.zip"
+url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924919"
+provenance = "github-attestations"
+
+[tools."aqua:rhysd/actionlint"."platforms.windows-x64-baseline"]
 checksum = "sha256:6e7241b51e6817ea6a047693d8e6fed13b31819c9a0dd6c5a726e1592d22f6e9"
 url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_windows_amd64.zip"
 url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924919"
@@ -166,7 +238,19 @@ url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86
 url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541932"
 provenance = "github-attestations"
 
+[tools."aqua:zizmorcore/zizmor"."platforms.linux-x64-baseline"]
+checksum = "sha256:bb110cc765eca9cd7efb2e284a956be5974c60027b0970f16397d86208a9957b"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541932"
+provenance = "github-attestations"
+
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-x64-musl"]
+checksum = "sha256:bb110cc765eca9cd7efb2e284a956be5974c60027b0970f16397d86208a9957b"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541932"
+provenance = "github-attestations"
+
+[tools."aqua:zizmorcore/zizmor"."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:bb110cc765eca9cd7efb2e284a956be5974c60027b0970f16397d86208a9957b"
 url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541932"
@@ -184,7 +268,19 @@ url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86
 url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541930"
 provenance = "github-attestations"
 
+[tools."aqua:zizmorcore/zizmor"."platforms.macos-x64-baseline"]
+checksum = "sha256:6983143c719ada6845a69cc4dd2bacc215f971662fecd8bbd2678388e5ce5969"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541930"
+provenance = "github-attestations"
+
 [tools."aqua:zizmorcore/zizmor"."platforms.windows-x64"]
+checksum = "sha256:d284a16e09d9df4ce2c000357e7b59bd531be093bea5718a1ce225b449b59d49"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541929"
+provenance = "github-attestations"
+
+[tools."aqua:zizmorcore/zizmor"."platforms.windows-x64-baseline"]
 checksum = "sha256:d284a16e09d9df4ce2c000357e7b59bd531be093bea5718a1ce225b449b59d49"
 url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541929"
@@ -251,37 +347,53 @@ url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-windows-x
 url_api = "https://api.github.com/repos/oven-sh/bun/releases/assets/665260164"
 
 [[tools."http:sgt"]]
-version = "0.31.0"
+version = "0.34.1"
 backend = "http:sgt"
-specifiers = ["0.31.0"]
+specifiers = ["0.34.1"]
 
 [tools."http:sgt"."platforms.linux-arm64"]
-checksum = "sha256:2c6b0489f2f6ca461b94c7eff8bf788c67b0dc4e5bdef1eda455e24677dd0334"
-url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.31.0/sgt-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:c0810d8fa2cf3b5042c42cde8f3089b6b5135e7b73ddc0183f596f97548c0792"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-aarch64-unknown-linux-musl.tar.gz"
 
 [tools."http:sgt"."platforms.linux-arm64-musl"]
-checksum = "sha256:2c6b0489f2f6ca461b94c7eff8bf788c67b0dc4e5bdef1eda455e24677dd0334"
-url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.31.0/sgt-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:c0810d8fa2cf3b5042c42cde8f3089b6b5135e7b73ddc0183f596f97548c0792"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-aarch64-unknown-linux-musl.tar.gz"
 
 [tools."http:sgt"."platforms.linux-x64"]
-checksum = "sha256:3404fe51d937b04f2d88f25274f53b45d144988ad33614f7165359066770fb3e"
-url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.31.0/sgt-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:dd52fa20661993b6bbf7f9f9ed050b139eee45f2921b27b89314dfa6dc9fcf4a"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-unknown-linux-musl.tar.gz"
+
+[tools."http:sgt"."platforms.linux-x64-baseline"]
+checksum = "sha256:dd52fa20661993b6bbf7f9f9ed050b139eee45f2921b27b89314dfa6dc9fcf4a"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-unknown-linux-musl.tar.gz"
 
 [tools."http:sgt"."platforms.linux-x64-musl"]
-checksum = "sha256:3404fe51d937b04f2d88f25274f53b45d144988ad33614f7165359066770fb3e"
-url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.31.0/sgt-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:dd52fa20661993b6bbf7f9f9ed050b139eee45f2921b27b89314dfa6dc9fcf4a"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-unknown-linux-musl.tar.gz"
+
+[tools."http:sgt"."platforms.linux-x64-musl-baseline"]
+checksum = "sha256:dd52fa20661993b6bbf7f9f9ed050b139eee45f2921b27b89314dfa6dc9fcf4a"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-unknown-linux-musl.tar.gz"
 
 [tools."http:sgt"."platforms.macos-arm64"]
-checksum = "sha256:d2c104dd9e32e49644a51671beb490a8cbdb7d9ce2ee09793a7adadaa689331b"
-url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.31.0/sgt-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:fedb5b7958bf815570faa33df869f8b1ce31140aa58b493077bf6350e2e263af"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-aarch64-apple-darwin.tar.gz"
 
 [tools."http:sgt"."platforms.macos-x64"]
-checksum = "sha256:c43578103a136fc04cd3525dd7bfcf48caf2267b33c7c3a23885a02a5548ee6a"
-url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.31.0/sgt-x86_64-apple-darwin.tar.gz"
+checksum = "sha256:b5c934da8eaf1ce3b2430f362037572b918b8fa9bb409a9b709e4f2f93d6fe38"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-apple-darwin.tar.gz"
+
+[tools."http:sgt"."platforms.macos-x64-baseline"]
+checksum = "sha256:b5c934da8eaf1ce3b2430f362037572b918b8fa9bb409a9b709e4f2f93d6fe38"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-apple-darwin.tar.gz"
 
 [tools."http:sgt"."platforms.windows-x64"]
-checksum = "sha256:f7e74877507781be7df5198853735458c32b58614f3ecc1cb28fe95f684a056d"
-url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.31.0/sgt-x86_64-pc-windows-msvc.tar.gz"
+checksum = "sha256:129919321a550b1ad7864a6719176ab4d6651d81b5bf27345f4b0e017cfb2676"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-pc-windows-msvc.tar.gz"
+
+[tools."http:sgt"."platforms.windows-x64-baseline"]
+checksum = "sha256:129919321a550b1ad7864a6719176ab4d6651d81b5bf27345f4b0e017cfb2676"
+url = "https://github.com/Braden1996/sergeant-releases/releases/download/v0.34.1/sgt-x86_64-pc-windows-msvc.tar.gz"
 
 [[tools.node]]
 version = "26.13.1"
@@ -300,7 +412,15 @@ url = "https://unofficial-builds.nodejs.org/download/release/v26.13.1/node-v26.1
 checksum = "sha256:518674de2b621728a5e4486f5fb3b7d2900bb3cc4aa97969edaa463db99f9778"
 url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.gz"
 
+[tools.node."platforms.linux-x64-baseline"]
+checksum = "sha256:518674de2b621728a5e4486f5fb3b7d2900bb3cc4aa97969edaa463db99f9778"
+url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.gz"
+
 [tools.node."platforms.linux-x64-musl"]
+checksum = "sha256:04bf9ed3e32ea139c9af52f6dd06879ff6f8880555a0aa1183ef2d156c0e02d3"
+url = "https://unofficial-builds.nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-x64-musl.tar.gz"
+
+[tools.node."platforms.linux-x64-musl-baseline"]
 checksum = "sha256:04bf9ed3e32ea139c9af52f6dd06879ff6f8880555a0aa1183ef2d156c0e02d3"
 url = "https://unofficial-builds.nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-x64-musl.tar.gz"
 
@@ -312,6 +432,14 @@ url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz"
 checksum = "sha256:82bb96078a24ca50b9c9a38f2379e6be6d87171fcd400fc14c8934b3bce96e2f"
 url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-x64.tar.gz"
 
+[tools.node."platforms.macos-x64-baseline"]
+checksum = "sha256:82bb96078a24ca50b9c9a38f2379e6be6d87171fcd400fc14c8934b3bce96e2f"
+url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-x64.tar.gz"
+
 [tools.node."platforms.windows-x64"]
+checksum = "sha256:e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7"
+url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip"
+
+[tools.node."platforms.windows-x64-baseline"]
 checksum = "sha256:e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7"
 url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip"

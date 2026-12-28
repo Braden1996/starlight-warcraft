@@ -70,18 +70,18 @@ export function luauTypeCard(label: string, view: Element | undefined): HoverCar
 
 const luauErrorSource: HoverCardSource = {
   selector: LUAU_ERROR_SELECTOR,
-  load: (anchor) => {
+  load: async (anchor) => {
     const message = anchor.dataset["luauError"];
-    return Promise.resolve(message === undefined ? undefined : luauErrorCard(message));
+    return await Promise.resolve(message === undefined ? undefined : luauErrorCard(message));
   },
 };
 
 const luauTypeSource: HoverCardSource = {
   selector: LUAU_TYPE_SELECTOR,
-  load: (anchor) => {
+  load: async (anchor) => {
     const label = anchor.dataset["luauType"];
     const view = anchor.querySelector(":scope > .luau-popup") ?? undefined;
-    return Promise.resolve(label === undefined ? undefined : luauTypeCard(label, view));
+    return await Promise.resolve(label === undefined ? undefined : luauTypeCard(label, view));
   },
 };
 

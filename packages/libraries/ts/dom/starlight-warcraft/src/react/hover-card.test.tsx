@@ -66,7 +66,7 @@ describe("luauTypeCard", () => {
 
 describe("hoverCardSources", () => {
   test("checks errors first and inferred types last, with the site's own sources between", () => {
-    const site = { selector: "a[data-sym]", load: () => Promise.resolve(undefined) };
+    const site = { selector: "a[data-sym]", load: async () => await Promise.resolve(undefined) };
     expect(hoverCardSources([site]).map((source) => source.selector)).toEqual([
       LUAU_ERROR_SELECTOR,
       "a[data-sym]",

@@ -47,8 +47,8 @@ bun add starlight-warcraft
 
 The package ships TypeScript and CSS sources, which Astro compiles with your site, so it has no build step. It needs
 Node 26 or newer, Astro 7 and Starlight 0.43 or newer. Each release is also attached to its
-[GitHub release](https://github.com/Braden1996/starlight-warcraft/releases) as a tarball with a `SHA256SUMS` file, and
-npm versions carry provenance from the release workflow.
+[GitHub release](https://github.com/Braden1996/starlight-warcraft/releases) as a tarball with a `SHA256SUMS` file.
+Versions published through GitHub Actions also include npm provenance.
 
 ## Add the theme
 

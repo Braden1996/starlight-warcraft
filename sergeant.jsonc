@@ -1,15 +1,32 @@
 {
   "$schema": "./.sergeant/schema.json",
-  "plugins": ["ts", "bun", "oxlint", "astro", "actionlint", "zizmor", "lychee", "secrets"],
-  "packages": ["packages/libraries/*/*/*", "packages/runtimes/*"],
+  "plugins": ["ts", "bun", "oxlint", "syncpack", "astro", "actionlint", "zizmor", "lychee", "secrets"],
+  "workspace": {
+    "manager": "bun",
+    "libraries": ["packages/libraries/ts/*/*"],
+    "runtimes": ["packages/runtimes/*"],
+  },
+  "lint": {
+    "warnings": "error",
+  },
+  "typescript": {
+    "typeAwareLint": true,
+  },
   "unused": {
     "enabled": true,
-    "rules": { "testOnly": "error", "devOnly": "error" },
+    "rules": {
+      "dependencies": "error",
+      "units": "error",
+      "testOnly": "error",
+      "devOnly": "error",
+      "declarations": "error",
+      "members": "error",
+      "subsystems": "error",
+    },
   },
   "boundaries": {
     "noUnitCycles": true,
-  },
-  "cache": {
-    "untrackable": "degrade",
+    "enforcePublishable": true,
+    "layers": [["@starlight-warcraft/library"], ["@starlight-warcraft/demo"]],
   },
 }
